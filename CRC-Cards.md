@@ -17,6 +17,7 @@
 ### AttendeeEditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
+| Allows an attendee to add/remove profile pictures | AttendeeController |
 | Allows an attendee to edit values displayed | AttendeeController |
 | Validates edits made by attendee |  |
 | Sends edits to AttendeeController |  |
@@ -40,6 +41,16 @@
 
 
 # Organizer
-### OrganizerMain
+### OrganizerActivity
 | Responsibilities | Collaborators |
 | --- | --- |
+| Displays the events of an organizer | Organizer |
+| Displays a button that allows organizer to create a new event | OrganizerController |
+
+### OrganizerEditActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allows user to generate a new unique QR code for check-ins | QRCodeController |
+| Allows user to reuse an existing QRCode for check-ins | QRCode |
+| Allows an organizer to view the list of attendees that have checked in to the event | EventController |
+| Allows an organizer to create and send notification/alerts to attendees | AlertEditActivity |
