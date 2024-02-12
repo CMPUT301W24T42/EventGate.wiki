@@ -50,8 +50,9 @@
 ### OrganizerEditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows user to generate a new unique QR code that links to event description and poster | QRCodeController |
-| Allows user to reuse an existing QRCode for check-ins | QRCode |
+| Allows an organizer to generate a new unique QR code that allows an attendee to check-in | QRCodeController |
+| Allows an organizer to generate a promotional QR code that links to an event's information and poster | QRCodeController |
+| Allows an organizer to reuse an existing QRCode for check-ins | QRCode |
 | Allows an organizer to view the list of attendees that have checked in to the event | Event |
 | Allows an organizer to create and send notification/alerts to attendees | AlertEditActivity |
 | Allows an organizer to upload an event poster | EventController |
