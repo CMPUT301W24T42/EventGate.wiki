@@ -81,6 +81,15 @@
 | --- | --- |
 | Gets input to from user to create an alert for an event | Event |
 
+# Administrator
+### AdminActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Displays all events created | Event |
+| Allows an administrator to see the information of any event |  |
+| Displays all users on the app |  |
+| Allows an administrator to see the profile of any user |  |
+
 # Event 
 ### EventController
 | Responsibilities | Collaborators |
@@ -116,6 +125,3 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Keeps a list of all the QRCodes generated|  |
-
-
-
