@@ -2,9 +2,9 @@
 ### Homepage
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays a button that sends user to AttendeeMain  | AttendeeMain |
-| Displays a button that sends user to OrganizerMain | OrganizerMain |
-| Displays a button that sends user to AdministratorMain | AdministratorMain |
+| Displays a button that sends user to AttendeeMain  | AttendeeActivity |
+| Displays a button that sends user to OrganizerMain | OrganizerActivity |
+| Displays a button that sends user to AdministratorMain | AdministratorActivity |
 
 # Attendee
 ### AttendeeActivity
