@@ -32,13 +32,24 @@
 | --- | --- |
 | Adds an event to the list of events and updates AttendeeActivity | AttendeeActivity |
 
+### AttendeeDB
+| Responsibilities | Collaborators |
+| --- | --- |
+| Create a new attendee with a name, homepage, and contact information in the Firebase Firestore database | AttendeeDBConnector
+| Update the values of an attendee in the Firebase Firestore database | Attendee |
+| Read the values of an attendee from the Firebase Firestore database |  |
+| Delete an attendee from the the Firebase Firestore database |  |
+
+### AttendeeDBConnector 
+| Responsibilities | Collaborators |
+| --- | --- |
+| Connects to the Firebase Firestore database | AttendeeDB |
 
 ### Attendee
 | Responsibilities | Collaborators |
 | --- | --- |
 | Keeps list of an attendee's events |  |
 | Keeps the personal information of an attendee |  |
-
 
 # Organizer
 ### OrganizerActivity
@@ -70,26 +81,41 @@
 | --- | --- |
 | Gets input to from user to create an alert for an event | Event |
 
-### QRCodeController 
-| Responsibilities | Collaborators |
-| --- | --- |
-| Updates the QRcode list by adding or removing| QRCode |
-
+# Event 
 ### EventController
 | Responsibilities | Collaborators |
 | --- | --- |
 | Updates the event list by adding or removing| Event |
 
-### QRCode
+### EventDB
 | Responsibilities | Collaborators |
 | --- | --- |
-| Keeps a list of all the QRCodes generated|  |
+| Creates a new event in the Firebase Firestore database | EventDBConnector |
+| Updates the information/values of an event in the Firebase Firestore database | Event | 
+| Read the information/values of an event in the Firebase Firestore database |  |
+
+### EventDBConnector
+| Responsibilities | Collaborators |
+| --- | --- |
+| Connects to the Firebase Firestore database | EventDB |
+
 ### Event
 | Responsibilities | Collaborators |
 | --- | --- |
 | Keeps a list of the events| CreateEventActivity |
 | Keeps a list of alerts linked with its corresponding events| AlertEditActivity |
 | Keeps a list of posters with its corresponding events|  |
+
+# QRCode
+### QRCodeController 
+| Responsibilities | Collaborators |
+| --- | --- |
+| Updates the QRcode list by adding or removing| QRCode |
+
+### QRCode
+| Responsibilities | Collaborators |
+| --- | --- |
+| Keeps a list of all the QRCodes generated|  |
 
 
 
