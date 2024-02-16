@@ -8,7 +8,7 @@ Story points are allocated from 1 to 5
 
 Risk is assigned using values Low, Medium and High
 
-Links to all issues and the half-way milestone [here](../User-Stories)
+Links to all issues and the half-way milestone [here](./User-Stories)
 
 ## Issue Records
 
