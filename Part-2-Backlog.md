@@ -56,26 +56,16 @@ Risk is assigned using values Low, Medium and High
 
 ![US 02 09 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/a960098c-be35-45b4-b432-500310a251dd)
 
+![US 03 02 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/cd1b90cf-b4c1-457e-a2bb-2e90f1bdbde0)
 
+![US 04 01 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/18047c0e-7696-46b9-a3da-4997c6f9e170)
 
+![US 04 02 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/73fa2bce-a93e-42ad-bab1-043afb4e8ae1)
 
+![US 04 03 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/e1569674-2ff2-4293-8f3e-a17630e419a1)
 
+![US 04 04 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/8319f038-6e8a-480e-a4da-d73dd6e3db72)
 
+![US 04 05 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/6df457a2-76f9-49bf-b3cf-619343431d50)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![US 04 06 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/5544d69b-5584-4579-a4a4-3f41a10f1ea2)
