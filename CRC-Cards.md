@@ -1,5 +1,5 @@
-# Home
-### Homepage
+# MainMenu
+### MainActivity
 | Responsibilities | Collaborators |
 | --- | --- |
 | Displays a button that sends user to AttendeeActivity  | AttendeeActivity |
@@ -10,22 +10,31 @@
 ### AttendeeActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows an attendee to edit their personal information | AttendeeEditActivity |
+| Allows an attendee to edit their personal information | AttendeeEditFragment |
+| Allows an attendee to edit their profile picture | ProfilePictureFragment |
 | Displays the events of an attendee | Attendee |
 | Displays a button that allows an attendee to scan QR code | AttendeeQRScan |
+| Allows user to go back to the main menu | MainActivity |
 
-### AttendeeEditActivity
+### AttendeeEditFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows an attendee to add/remove profile pictures | AttendeeController |
 | Allows an attendee to edit values displayed | AttendeeController |
-| Validates edits made by attendee |  |
-| Sends edits to AttendeeController |  |
+| Allows an attendee to enable/disable geolocation tracking |  |
+| Sets a default profile picture once the user's name is entered | AttendeeController |
+
+### ProfilePictureFragment
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allows an attendee to upload a profile picture | AttendeeController |
+| Allows an attendee to remove a profile picture | AttendeeController |
 
 ### AttendeeEventActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays info and announcements regarding an event | EventController |
+| Displays information regarding an event | Event |
+| Displays announcements regarding an event | Event |
+| Allows attendee to swipe through posters for an event | Event |
 
 ### AttendeeController
 | Responsibilities | Collaborators |
