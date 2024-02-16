@@ -1,18 +1,18 @@
 ## User stories detailing rationale below
 
 ## Organizer
-- [US 01.01.01](#US-01-01-01)
+- <a href="#US 01.01.01">US 01.01.01</a>
 - <a href="#US 01.01.02">US 01.01.02</a>
 - <a href="#US 01.02.01">US 01.02.01</a>
 - <a href="#US 01.03.01">US 01.03.01</a>
 - <a href="#US 01.04.01">US 01.04.01</a>
 - <a href="#US 01.05.01">US 01.05.01</a>
-<a href="#US 01.06.01">US 01.06.01</a>
-<a href="#US 01.07.01">US 01.07.01</a>
-<a href="#US 01.08.01">US 01.08.01</a>
-<a href="#US 01.09.01">US 01.09.01</a>
-<a href="#US 01.10.01">US 01.10.01</a>
-<a href="#US 01.11.01">US 01.11.01</a>
+- <a href="#US 01.06.01">US 01.06.01</a>
+- <a href="#US 01.07.01">US 01.07.01</a>
+- <a href="#US 01.08.01">US 01.08.01</a>
+- <a href="#US 01.09.01">US 01.09.01</a>
+- <a href="#US 01.10.01">US 01.10.01</a>
+- <a href="#US 01.11.01">US 01.11.01</a>
 
 ## Attendee
 
@@ -23,7 +23,7 @@
 ## Organizer
 | Type | Description |
 | --- | --- |
-| User Story ID  | [US 01.01.01](#US-01-01-01) |
+| User Story ID  | <span id="US 01.01.01" href="#US 01.01.01">US 01.01.01</span> |
 | Description | As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins. |
 
 | Type | Description |
