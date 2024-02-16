@@ -12,7 +12,7 @@
 ## Organizer
 | Type | Description |
 | --- | --- |
-| User Story ID  | <h2> id="US 01.01.01" href="#US 01.01.01">US 01.01.01</h2> |
+| User Story ID  | <h2 id="US 01.01.01">US 01.01.01</h2> |
 | Description | As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins. |
 
 | Type | Description |
