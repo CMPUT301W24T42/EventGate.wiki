@@ -1,7 +1,7 @@
 ## User stories detailing rationale below
 
 ## Organizer
-<a href="#US 01.01.01">Text Box 1</a>
+<a href="#US 01.01.01">US 01.01.01</a>
 
 ## Attendee
 
