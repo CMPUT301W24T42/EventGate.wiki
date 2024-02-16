@@ -8,3 +8,6 @@
 | jsu8 | jsu1261 |
 | haotai | JasonZhai-9936 |
 | saquresh | Shabz55 |
+
+## Meeting Minutes
+
