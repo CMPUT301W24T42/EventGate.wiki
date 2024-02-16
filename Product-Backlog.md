@@ -71,3 +71,6 @@ Links to all issues and the half-way milestone [here](./User-Stories)
 ![US 04 05 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/6df457a2-76f9-49bf-b3cf-619343431d50)
 
 ![US 04 06 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/5544d69b-5584-4579-a4a4-3f41a10f1ea2)
+
+![Halfway Checkpoint](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/b5491ab4-2837-4b7e-a73f-b6f73651366e)
+
