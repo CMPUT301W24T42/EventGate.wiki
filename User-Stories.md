@@ -2,17 +2,17 @@
 
 ## Organizer
 - [US 01.01.01](#US_01_01_01)
-- <a href="#US 01.01.02">US 01.01.02</a>
-- <a href="#US 01.02.01">US 01.02.01</a>
-- <a href="#US 01.03.01">US 01.03.01</a>
-- <a href="#US 01.04.01">US 01.04.01</a>
-- <a href="#US 01.05.01">US 01.05.01</a>
-- <a href="#US 01.06.01">US 01.06.01</a>
-- <a href="#US 01.07.01">US 01.07.01</a>
-- <a href="#US 01.08.01">US 01.08.01</a>
-- <a href="#US 01.09.01">US 01.09.01</a>
-- <a href="#US 01.10.01">US 01.10.01</a>
-- <a href="#US 01.11.01">US 01.11.01</a>
+- [US 01.01.02](#US_01_01_02)
+- [US 01.02.01](#US_01_02_01)
+- [US 01.03.01](#US_01_03_01)
+- [US 01.04.01](#US_01_04_01)
+- [US 01.05.01](#US_01_05_01)
+- [US 01.06.01](#US_01_06_01)
+- [US 01.07.01](#US_01_07_01)
+- [US 01.08.01](#US_01_08_01)
+- [US 01.09.01](#US_01_09_01)
+- [US 01.10.01](#US_01_10_01)
+- [US 01.11.01](#US_01_11_01)
 
 ## Attendee
 
@@ -28,7 +28,7 @@
 
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.01.02">US 01.01.02</span> |
+| User Story ID  | <span id="US_01_01_02">US 01.01.02</span> |
 | Description | As an organizer, I want the option to reuse an existing QR code for attendee check-ins. |
 
 | Type | Description |
