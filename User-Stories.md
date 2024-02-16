@@ -33,52 +33,52 @@
 
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.02.01">US 01.02.01</span> |
+| User Story ID  | <span id="US_01_02_01">US 01.02.01</span> |
 | Description | As an organizer, I want to view the list of attendees who have checked in to my event. |
 
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.03.01">US 01.03.01</span> |
+| User Story ID  | <span id="US_01_03_01">US 01.03.01</span> |
 | Description | As an organizer, I want to send notifications to all attendees through the app. |
 
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.04.01">US 01.04.01</span> |
+| User Story ID  | <span id="US_01_04_01">US 01.04.01</span> |
 | Description | As an organizer, I want to upload an event poster to provide visual information to attendees. |
 
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.05.01">US 01.05.01</span> |
+| User Story ID  | <span id="US_01_05_01">US 01.05.01</span> |
 | Description | As an organizer, I want to track real-time attendance and receive alerts for important milestones. |
 
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.06.01">US 01.06.01</span> |
+| User Story ID  | <span id="US_01_06_01">US 01.06.01</span> |
 | Description | As an organizer, I want to share a generator QR code image to other apps so I can email or update other documents with the QR code. |
 
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.07.01">US 01.07.01</span> |
+| User Story ID  | <span id="US_01_07_01">US 01.07.01</span> |
 | Description | As an organizer, I want to create a new event and generate a unique promotion QR code that links to the event description and event poster in the app. |
 
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.08.01">US 01.08.01</span> |
+| User Story ID  | <span id="US_01_08_01">US 01.08.01</span> |
 | Description | As an organizer, I want to see on a map where users are checking in from. |
 
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.09.01">US 01.09.01</span> |
+| User Story ID  | <span id="US_01_09_01">US 01.09.01</span> |
 | Description | As an organizer, I want to see how many times an attendee has checked into an event. |
 
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.10.01">US 01.10.01</span> |
+| User Story ID  | <span id="US_01_10_01">US 01.10.01</span> |
 | Description | As an organizer, I want to see who is signed up to attend my event. |
 
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.11.01">US 01.11.01</span> |
+| User Story ID  | <span id="US_01_11_01">US 01.11.01</span> |
 | Description | As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event. |
 
 ## Attendee
