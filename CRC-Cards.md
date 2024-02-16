@@ -74,18 +74,18 @@
 | Allows an organizer to generate a promotional QR code that links to an event's information and poster | Event |
 | Allows an organizer to reuse an existing QRCode for check-ins | QRCode |
 
-### OrganizerEditActivity
+### OrganizerEditFragment
 | Responsibilities | Collaborators |
 | --- | --- |
 | Allows an organizer to view the list of attendees that have checked in to the event | Event |
-| Allows an organizer to create and send notification/alerts to attendees | AlertEditActivity |
+| Allows an organizer to create and send notification/alerts to attendees | AlertEditFragment |
 | Allows an organizer to upload an event poster | EventController |
 | Allows an organizer to track real-time attendance and receive alerts for milestones |  |
 | Allows an organizer to share the QR code image to other apps |  |
 | Allows an organizer to view map that shows where attendees are checking in from |  |
 | Allows an organizer to see how many times an attendee has checked in |  |
 
-### AlertEditActivity
+### AlertEditFragment
 | Responsibilities | Collaborators |
 | --- | --- |
 | Gets input to from user to create an alert for an event | Event |
@@ -121,7 +121,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Keeps a list of the events| CreateEventActivity |
-| Keeps a list of alerts linked with its corresponding events| AlertEditActivity |
+| Keeps a list of alerts linked with its corresponding events| AlertEditFragment |
 | Keeps a list of posters with its corresponding events|  |
 
 # QRCode
