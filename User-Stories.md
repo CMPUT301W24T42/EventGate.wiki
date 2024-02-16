@@ -1,12 +1,12 @@
 ## User stories detailing rationale below
 
 ## Organizer
-<a href="#US 01.01.01">US 01.01.01</a>
-<a href="#US 01.01.02">US 01.01.02</a>
-<a href="#US 01.02.01">US 01.02.01</a>
-<a href="#US 01.03.01">US 01.03.01</a>
-<a href="#US 01.04.01">US 01.04.01</a>
-<a href="#US 01.05.01">US 01.05.01</a>
+- [US 01.01.01](#US-01-01-01)
+- <a href="#US 01.01.02">US 01.01.02</a>
+- <a href="#US 01.02.01">US 01.02.01</a>
+- <a href="#US 01.03.01">US 01.03.01</a>
+- <a href="#US 01.04.01">US 01.04.01</a>
+- <a href="#US 01.05.01">US 01.05.01</a>
 <a href="#US 01.06.01">US 01.06.01</a>
 <a href="#US 01.07.01">US 01.07.01</a>
 <a href="#US 01.08.01">US 01.08.01</a>
