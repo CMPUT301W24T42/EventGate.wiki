@@ -8,6 +8,8 @@ Story points are allocated from 1 to 5
 
 Risk is assigned using values Low, Medium and High
 
+Links to all issues and the half-way milestone [here](../User-Stories)
+
 ## Issue Records
 
 ![US 01 01 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/063acb5b-dd1f-4925-83f4-610161822e00)
