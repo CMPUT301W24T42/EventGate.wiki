@@ -1,7 +1,7 @@
 ## User stories detailing rationale below
 
 ## Organizer
-- [US 01.01.01](#textbox1)
+- [US 01.01.01](#US_01_01_01)
 - <a href="#US 01.01.02">US 01.01.02</a>
 - <a href="#US 01.02.01">US 01.02.01</a>
 - <a href="#US 01.03.01">US 01.03.01</a>
