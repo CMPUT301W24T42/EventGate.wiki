@@ -1,5 +1,3 @@
-## Wednesday, February 7, 2024
-
 ### Attendance
 - Gilbert Bulatao
 - Colton Schneider
