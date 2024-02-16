@@ -67,6 +67,8 @@
 | --- | --- |
 | Displays the events of an organizer | Event |
 | Displays a button that allows organizer to create a new event | EventController |
+| Allows Organizer to see on a map where users are checking in from |  |
+| Displays a button that sends Organizer back to the main menu | MainActivity |
 
 ### CreateEventFragment
 | Responsibilities | Collaborators |
@@ -82,24 +84,27 @@
 | Allows an organizer to view the list of attendees that have checked in to the event | Event |
 | Allows an organizer to create and send notification/alerts to attendees | AlertEditFragment |
 | Allows an organizer to upload an event poster | EventController |
-| Allows an organizer to track real-time attendance and receive alerts for milestones |  |
+| Allows an organizer to track real-time attendance and receive alerts for milestones | Event |
 | Allows an organizer to share the QR code image to other apps |  |
 | Allows an organizer to view map that shows where attendees are checking in from |  |
-| Allows an organizer to see how many times an attendee has checked in |  |
+| Allows an organizer to see how many times an attendee has checked in | Event |
+| Allows an organizer to enable/disable geolocation tracking |  |
 
 ### AlertEditFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| Gets input to from user to create an alert for an event | Event |
+| Gets input to from user to create an alert for an event | EventController |
 
 # Administrator
 ### AdminActivity
 | Responsibilities | Collaborators |
 | --- | --- |
+| Verifies that user is an admin |  |
 | Displays all events created | Event |
-| Allows an administrator to see the information of any event |  |
+| Allows an administrator to see the information of any event | Event |
 | Displays all users on the app |  |
-| Allows an administrator to see the profile of any user |  |
+| Allows an administrator to see the profile of any user | Attendee |
+| Allows user to go back to the main menu | MainActivity |
 
 # Event 
 ### EventController
