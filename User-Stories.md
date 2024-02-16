@@ -1,7 +1,7 @@
 ## User stories detailing rationale below
 
 ## Organizer
-- <a href="#US 01.01.01">US 01.01.01</a>
+- [US 01.01.01](#textbox1)
 - <a href="#US 01.01.02">US 01.01.02</a>
 - <a href="#US 01.02.01">US 01.02.01</a>
 - <a href="#US 01.03.01">US 01.03.01</a>
@@ -23,7 +23,7 @@
 ## Organizer
 | Type | Description |
 | --- | --- |
-| User Story ID  | <span id="US 01.01.01" href="#US 01.01.01">US 01.01.01</span> |
+| User Story ID  | <span id="US_01_01_01">US 01.01.01</span> |
 | Description | As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins. |
 
 | Type | Description |
