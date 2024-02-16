@@ -1,6 +1,6 @@
 # Welcome to the EventGate wiki!
 
-# Members:
+## Team Members:
 | CCID | Github Username |
 | --- | --- |
 | ceddie1 | Eddie1288 |
