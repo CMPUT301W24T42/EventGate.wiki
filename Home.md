@@ -1,4 +1,4 @@
-### Welcome to the EventGate wiki!
+**### Welcome to the EventGate wiki!**
 
 # Members:
 | CCID | Github Username |
