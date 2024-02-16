@@ -1,4 +1,4 @@
-- [Project (kanban) board](../projects/2)
+- [Project (kanban) board](../../projects/2)
 - [Half-way Milestone Tracker](../milestone/1)
 
 # Links to All User Story Issues
