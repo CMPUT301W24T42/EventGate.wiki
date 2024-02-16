@@ -10,4 +10,5 @@
 | saquresh | Shabz55 |
 
 ## Meeting Minutes
-[[February 7, 2024]]
+- [[February 7, 2024]]
+- [[February 14, 2024]]
