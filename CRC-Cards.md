@@ -22,6 +22,7 @@
 | Allows an attendee to edit values displayed | AttendeeController |
 | Allows an attendee to enable/disable geolocation tracking |  |
 | Sets a default profile picture once the user's name is entered | AttendeeController |
+| Validates changes made to attendee information |  |
 
 ### ProfilePictureFragment
 | Responsibilities | Collaborators |
@@ -67,14 +68,15 @@
 | Displays the events of an organizer | Event |
 | Displays a button that allows organizer to create a new event | EventController |
 
-### CreateEventActivity
+### CreateEventFragment
 | Responsibilities | Collaborators |
 | --- | --- |
+| Allows an organizer to name the event | EventController |
 | Allows an organizer to generate a new unique QR code that allows an attendee to check-in | QRCodeController |
 | Allows an organizer to generate a promotional QR code that links to an event's information and poster | Event |
 | Allows an organizer to reuse an existing QRCode for check-ins | QRCode |
 
-### OrganizerEditFragment
+### EventEditFragment
 | Responsibilities | Collaborators |
 | --- | --- |
 | Allows an organizer to view the list of attendees that have checked in to the event | Event |
