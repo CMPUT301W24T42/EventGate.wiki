@@ -132,6 +132,11 @@
 | Keeps a list of posters with its corresponding events|  |
 
 # QRCode
+### QRCodeScanner
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allows user to scan a QRCode|  |
+
 ### QRCodeController 
 | Responsibilities | Collaborators |
 | --- | --- |
