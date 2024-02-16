@@ -34,6 +34,46 @@ Risk is assigned using values Low, Medium and High
 
 ![US 01 11 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/92d81667-d40f-409e-9bc5-e804b747bef1)
 
+![US 02 01 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/b1201b71-c582-439a-bdb7-587c64fe436f)
+
+![US 02 02 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/c5fc7871-7158-4add-9644-74f91ef863cc)
+
+![US 02 02 02](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/66a65d3f-9e89-4669-977c-fc8357f7814f)
+
+![US 02 02 03](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/4f894a44-61b2-4ced-9b49-890ff248a943)
+
+![US 02 03 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/0b0ec104-72af-477c-b89c-2728a692b46f)
+
+![US 02 04 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/58732321-18cd-4a47-9b05-17f11458c157)
+
+![US 02 05 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/124b8e23-e871-47f8-9626-6ed1ad738c09)
+
+![US 02 06 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/7e3e5da7-191c-4b31-b536-63b4c22fa601)
+
+![US 02 07 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/c668ae71-087a-47fc-8bf9-75bbfe2a2ba5)
+
+![US 02 08 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/c57a44b2-df22-4b5d-98ee-dffa8dec50ca)
+
+![US 02 09 01](https://github.com/CMPUT301W24T42/EventGate/assets/122130586/a960098c-be35-45b4-b432-500310a251dd)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
