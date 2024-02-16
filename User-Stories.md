@@ -1,6 +1,14 @@
 ## User stories detailing rationale below
 
 ## Organizer
+
+## Attendee
+
+## Both
+
+## Administrator
+
+## Organizer
 | Type | Description |
 | --- | --- |
 | User Story ID  | US 01.01.01 |
