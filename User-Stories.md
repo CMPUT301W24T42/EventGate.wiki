@@ -1,4 +1,7 @@
-## User stories detailing rationale below
+- [Project (kanban) board](../projects/2)
+- [Half-way Milestone Tracker](../milestone/1)
+
+# Links to All User Story Issues
 
 ## Organizer
 - [US 01.01.01](../issues/1)
