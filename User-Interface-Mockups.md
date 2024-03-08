@@ -1,10 +1,10 @@
-## Story Board Screen Descriptions
-[UI Mockup.pdf](https://github.com/CMPUT301W24T42/EventGate/files/14517817/UI.Mockup.pdf)
+## 
+[UI Mockup.pdf](https://github.com/CMPUT301W24T42/EventGate/files/14542187/UI.Mockup.pdf)
+Story Board Screen Descriptions
+![Attendees](https://github.com/CMPUT301W24T42/EventGate/assets/65744656/57192aed-b686-48f6-b018-494b5c50c0cc)
 
-![Screenshot_1](https://github.com/CMPUT301W24T42/EventGate/assets/65744656/c50dce2e-b401-4b01-9308-afceeac8cf07)
-![Screenshot_2](https://github.com/CMPUT301W24T42/EventGate/assets/65744656/23eae1b8-f66d-48c8-bfea-038b035d7507)
-![Screenshot_3](https://github.com/CMPUT301W24T42/EventGate/assets/65744656/172d362f-cb4f-43be-a733-59b495b4e843)
-![Screenshot_4](https://github.com/CMPUT301W24T42/EventGate/assets/65744656/2d304240-351f-4bc4-a63b-57bb386c415f)
+![Organizers](https://github.com/CMPUT301W24T42/EventGate/assets/65744656/090679c9-d840-49bb-a699-87b79be0a643)
+![Admins](https://github.com/CMPUT301W24T42/EventGate/assets/65744656/5cfdb5f6-094d-43b8-b31f-efef7faaa05b)
 
 ## Story Board Use Case Flows
 
